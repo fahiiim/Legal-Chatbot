@@ -70,6 +70,8 @@ def convert_markdown_to_html(text: str) -> str:
     
     import html as html_lib
     
+import utils.transport
+import utils.session
     # Escape HTML special characters first
     text = html_lib.escape(text)
     
